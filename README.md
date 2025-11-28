@@ -93,7 +93,7 @@ pip install -r requirements.txt
 ```bash
 cd visionflow-v2
 source venv/bin/activate
-python3 src/app/main_with_web.py
+python3 src/app/local_pipeline.py
 ```
 
 Deja esta terminal abierta. El backend quedará disponible en `http://localhost:5001`.
