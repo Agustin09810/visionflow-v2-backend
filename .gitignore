@@ -1,0 +1,68 @@
+# Large model files
+models/yolo/yolov4.weights
+*.weights
+
+# Output files
+output/
+*.mp4
+*.avi
+*.jpg
+*.png
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.venv
+env/
+venv/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# User specified exclusions
+models/yolo11/yolo11n.mlpackage
+models/yolo11/yolo11n.mlpackage/Data
+models/yolo11/yolo11n.mlpackage/Data/com.apple.CoreML
+models/yolo11/yolo11n.mlpackage/Data/com.apple.CoreML/weights
+models/yolo11/yolo11n.mlpackage/Data/com.apple.CoreML/weights/weight.bin
+models/yolo11/yolo11n.mlpackage/Data/com.apple.CoreML/model.mlmodel
+models/yolo11/yolo11n.mlpackage/Manifest.json
+.env.local
+verify_env.py
